@@ -21,7 +21,7 @@ eio --product SRTM3 clip -o Switzerland-90m-DEM.tif --bounds 6.00 45.76 10.45 47
 For the COMSO-1 domain, the bounding box is [-0.672729 42.1354 17.5385 50.39].
 
 ## Python
-In python we can use xarray and rasterio to import the DEM.
+In python we can use [xarray](http://xarray.pydata.org/en/stable/) and [rasterio](https://rasterio.readthedocs.io/en/latest/) to import the DEM.
 
 ```python
 import xarray as xr
