@@ -30,6 +30,6 @@ dem = xr.open_rasterio("Switzerland-90m-DEM.tif")
 dem = dem.isel(band=0, drop=True)
 dem.plot()
 ```
-
+![](https://github.com/OpheliaMiralles/WindDownscaling_EPFL_UNIBE/blob/master/docs/figures/switzerland_dem_90.png)
 
 Next, we can use the MeteoSwiss package [topo-descriptors](https://github.com/MeteoSwiss/topo-descriptors) to calculate topographical descriptors. 
