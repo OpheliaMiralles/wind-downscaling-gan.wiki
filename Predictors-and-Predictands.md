@@ -15,6 +15,7 @@ see the full list of available variables [HERE](https://cds.climate.copernicus.e
 * Forecast surface roughness [m]
 * surface stress [N m-2 s]
 * Surface sensible heat flux [J m-2]
+* boundary layer height [m]
 
 ### 3D (multiple layers close to the ground, usually on pressure level)
 see the full list of available variables [HERE](https://cds.climate.copernicus.eu/cdsapp#!/dataset/reanalysis-era5-single-levels?tab=overview)
