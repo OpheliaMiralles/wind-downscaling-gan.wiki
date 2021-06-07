@@ -1,6 +1,6 @@
 # Predictors
 ## Dynamical variables from ERA5
-hourly data on 0.25 degrees (~30 km) grid
+hourly data on 0.25 degrees (~30 km) grid. Available between 01.01.1979 - today.
 
 ### 2D 
 see the full list of available variables [HERE](https://cds.climate.copernicus.eu/cdsapp#!/dataset/reanalysis-era5-single-levels?tab=overview)
@@ -35,9 +35,13 @@ There are multiple data sources:
 * Switzerland: https://www.wsl.ch/de/projekte/corine-schweiz.html
 
 ## SwissMetNet stations (observations)
+Available between 1979 - today.
+Not sure how to use the observations: as predictor or just for validation? 
+* 10m wind (u and v) [m/s]
+* gust wind (speed) [m/s]
 
 # Predictands
-hourly COSMO-1 analysis on a 1km grid
+hourly COSMO-1 analysis on a 1km grid. Only available between 01.04.2016 - 29.10.2020.
 ### dynamical
 * 10m wind (u and v) [m/s]
 * 10m wind gust (maximum wind speed) [m/s]
