@@ -29,10 +29,12 @@ see [python package](https://github.com/MeteoSwiss/topo-descriptors) by MeteoSwi
 * we can either use the COSMO-1 height [m] on a 1km grid or DEM from SRTM on a 90m grid
 
 ### Land cover types
-There are mutliple data sources:
+There are multiple data sources:
 * Global: https://lcviewer.vito.be/
 * Europe: https://land.copernicus.eu/pan-european/corine-land-cover/clc2018
 * Switzerland: https://www.wsl.ch/de/projekte/corine-schweiz.html
+
+## SwissMetNet stations (observations)
 
 # Predictands
 hourly COSMO-1 analysis on a 1km grid
